@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monster Bash</title>
+  <link rel="stylesheet" href="display.css">
+</head>
+<body>
+  <h1>Welcome to the Monster Bash!</h1>
+  <p>Are you ready to bash some Monsters?</p>
+
+  
+  <section id="hero">
+  <h2>Hero</h2>
+  <img id="heroImage" src="hero.png" alt="Hero" width="150" height="150">
+  <div id="heroStats">
+    <p id="heroHealth">HP: --/--</p>
+    <p id="heroEnergy">Energy: --</p>
+  </div>
+  <h3>Attacks</h3>
+  <ul id="attackList"></ul>
+</section>
+
+<section id="monsters">
+  <h2>Monsters</h2>
+  <div id="monstersRow"></div>
+</section>
+
+<section id="battleLog">
+  <h2>Battle Log</h2>
+  <div id="log"></div>
+  <h3>Dynamic Plan</h3>
+  <div id="dpView"></div>
+</section>
+
+<section id="controls">
+  <button id="newRun">New Run</button>
+  <button id="planMinEnergy">Plan: Minimize Energy</button>
+  <button id="planMaxDamage">Plan: Maximize Damage</button>
+ 
+</section>
+
+  <script src="display.js"></script>
+</body>
+</html>
